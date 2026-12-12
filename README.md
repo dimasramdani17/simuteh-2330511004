@@ -56,26 +56,26 @@ Berikut merupakan struktur direktori proyek SIMUTEH yang mencakup seluruh tahapa
 simuteh-2330511004/
 │
 ├── data/
-│   ├── sintetis/               # Dataset citra sintetis P1-P6 (SEED 1004)
-│   └── sintetis_300/           # Dataset yang diperbanyak (P11-P12)
+│   ├── sintetis/               
+│   └── sintetis_300/          
 │
-├── hasil/                      # Hasil evaluasi (CSV, JSON, Gambar)
+├── hasil/                      
 │   ├── param_praproses.json
 │   ├── param_bercak.json
 │   ├── p9_skala_fitur_pilihan.joblib
 │   └── p10_keputusan_normalisasi.csv
 │
-├── notebook/                   # Notebook praktikum
-│   ├── B1..B5_*.ipynb          # Akuisisi & Praproses
-│   ├── P5_tepi.ipynb           # Deteksi Tepi
-│   ├── P6_morfologi.ipynb      # Morfologi & Komponen
-│   ├── P7_segmentasi.ipynb     # Segmentasi Lanjutan (Otsu, Watershed)
-│   ├── P9_fitur.ipynb          # Ekstraksi Fitur (GLCM, LBP, HOG)
-│   ├── P10_geometri.ipynb      # Normalisasi Orientasi & Geometri
-│   ├── P11_klasifikasi.ipynb   # Klasifikasi SVM & Data Leakage
-│   └── P12_cnn.ipynb           # CNN & Transfer Learning
+├── notebook/                   
+│   ├── B1..B5_*.ipynb         
+│   ├── P5_tepi.ipynb          
+│   ├── P6_morfologi.ipynb      
+│   ├── P7_segmentasi.ipynb     
+│   ├── P9_fitur.ipynb          
+│   ├── P10_geometri.ipynb      
+│   ├── P11_klasifikasi.ipynb  
+│   └── P12_cnn.ipynb           
 │
-├── src/                        # Modul program utama
+├── src/                       
 │   ├── praproses.py
 │   ├── utils_tepi.py
 │   ├── bercak.py
